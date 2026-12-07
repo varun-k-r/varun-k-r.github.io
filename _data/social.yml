@@ -1,0 +1,7 @@
+- key: email
+  label: Email
+  prefix: "mailto:"
+- key: googlescholar
+  label: Google Scholar
+- key: cv
+  label: Curriculum Vitae

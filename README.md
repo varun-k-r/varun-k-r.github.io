@@ -12,4 +12,4 @@ Personal academic website of Varun Karekurve-Ramachandra, Assistant Professor of
 
 Contact: [varun.rama@usc.edu](mailto:varun.rama@usc.edu)
 
-Built with [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) and GitHub Pages. Website design inspired by [Shiro Kuriwaki](https://www.shirokuriwaki.com/).
+Built with [Jekyll Theme Offprint](https://github.com/gojiplus/jekyll-theme-offprint) by [Gaurav Sood](https://www.gsood.com/) and hosted on GitHub Pages. I also took some inspiration from [Shiro Kuriwaki’s website](https://www.shirokuriwaki.com/), which in turn credits CSS from Matt Blackwell and inspiration from Sirus Bouchat, Andrew Hall, and Hanno Hilbig.

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+<head>
+{% include head.html %}
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="page">
+{% include masthead.html %}
+<main id="main-content">
+{% if page.url != '/' %}{% if page.title %}<h2>{{ page.title | escape }}</h2>{% endif %}{% endif %}
+{{ content }}
+</main>
+{% include footer.html %}
+</div>
+</body>
+</html>

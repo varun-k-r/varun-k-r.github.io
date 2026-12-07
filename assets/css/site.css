@@ -1,0 +1,30 @@
+/* Small adaptations for the existing content; typography and layout use Offprint. */
+:root { --paper: #fff; }
+@media (prefers-color-scheme: dark) { :root { --paper: #14120f; } }
+.masthead { display: grid; grid-template-columns: minmax(0, 1fr) 140px; gap: 1.2rem 1.5rem; align-items: start; }
+.masthead .profile-photo { display: block; width: 140px; height: auto; }
+.masthead .role { margin-bottom: 0; }
+.masthead nav { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .65rem 1.3rem; }
+.masthead nav a { margin-right: 0; white-space: nowrap; }
+.affiliation { display: none; }
+.site-section { margin-top: 3rem; scroll-margin-top: 1.25rem; }
+.site-section:first-child { margin-top: 0; }
+.site-section > h2 { margin-top: 0; }
+.site-section h3 { font-size: 1.02rem; font-weight: 600; margin: 1.7rem 0 .75rem; }
+.site-section h4 { font-size: 1rem; }
+.site-section [id] { scroll-margin-top: 1.25rem; }
+.page-intro { font-weight: 600; }
+figure { margin: 1.5rem 0 2rem; }
+figure img { display: block; max-width: 100%; height: auto; }
+figure img[width="768"][height="1024"] { max-height: 700px; width: auto; }
+.website-credit { margin: 1.25rem 0 0; font-size: .72rem; line-height: 1.65; letter-spacing: normal; text-transform: none; }
+.website-credit a { margin-right: 0; color: var(--accent); text-decoration: underline; text-decoration-color: var(--underline); }
+.skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 10; padding: .5rem .75rem; background: var(--paper); }
+.skip-link:focus { top: .5rem; }
+@media (max-width: 480px) {
+  .page { padding-top: 2rem; }
+  .masthead { grid-template-columns: minmax(0, 1fr) 100px; gap: 1rem; }
+  .masthead .profile-photo { width: 100px; }
+  .masthead h1 { font-size: 1.35rem; }
+  .masthead .role { font-size: .85rem; }
+}

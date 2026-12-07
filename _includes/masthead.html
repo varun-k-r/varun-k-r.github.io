@@ -1,0 +1,12 @@
+<header class="masthead">
+  <div class="masthead-copy">
+    <h1><a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a></h1>
+    {% if site.author.role %}<p class="role">{{ site.author.role | escape }}</p>{% endif %}
+  </div>
+  <img class="profile-photo" src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name | escape }}" width="973" height="1365" decoding="async">
+  <nav aria-label="Main navigation">
+    {% for item in site.data.navigation %}
+    <a href="{% if page.url == '/' %}{{ item.url | remove_first: '/' }}{% else %}{{ item.url | relative_url }}{% endif %}">{{ item.title | escape }}</a>
+    {% endfor %}
+  </nav>
+</header>
