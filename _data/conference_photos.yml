@@ -1,0 +1,15 @@
+- year: 2026
+  photo: /assets/images/conference-2026.jpg
+  thumbnail: /assets/images/conference-2026-preview.jpg
+  width: 480
+  height: 640
+- year: 2025
+  photo: /assets/images/conference-2025.jpg
+  thumbnail: /assets/images/conference-2025-preview.jpg
+  width: 640
+  height: 427
+- year: 2024
+  photo: /assets/images/conference-2024.jpg
+  thumbnail: /assets/images/conference-2024-preview.jpg
+  width: 640
+  height: 427

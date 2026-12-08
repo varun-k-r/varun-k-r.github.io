@@ -10,7 +10,7 @@
 
 <p>Thanks,<br><a href="https://zuheirdesai.com/">Zuheir Desai</a> and Varun Karekurve-Ramachandra</p>
 
-<figure><img src="{{ '/assets/images/conference-2026.jpg' | relative_url }}" alt="Keynote presentation at the 2026 Political Economy of Development conference" width="768" height="1024" loading="lazy"></figure>
+<figure class="conference-photo"><a href="{{ '/assets/images/conference-2026.jpg' | relative_url }}" aria-label="View full-size 2026 conference photo"><img src="{{ '/assets/images/conference-2026.jpg' | relative_url }}" alt="Keynote presentation at the 2026 Political Economy of Development conference" width="768" height="1024" loading="lazy"></a><figcaption><a href="{{ '/assets/images/conference-2026.jpg' | relative_url }}">View full-size photo</a></figcaption></figure>
 
 ## 2025
 
@@ -18,7 +18,7 @@
 
 <p>Thanks,<br><a href="https://zuheirdesai.com/">Zuheir Desai</a> and Varun Karekurve-Ramachandra</p>
 
-<figure><img src="{{ '/assets/images/conference-2025.jpg' | relative_url }}" alt="Political Economy of Development conference, 2025" width="5472" height="3648" loading="lazy"></figure>
+<figure class="conference-photo"><a href="{{ '/assets/images/conference-2025.jpg' | relative_url }}" aria-label="View full-size 2025 conference photo"><img src="{{ '/assets/images/conference-2025-display.jpg' | relative_url }}" alt="Political Economy of Development conference, 2025" width="1600" height="1067" loading="lazy"></a><figcaption><a href="{{ '/assets/images/conference-2025.jpg' | relative_url }}">View full-size photo</a></figcaption></figure>
 
 ## 2024
 
@@ -26,4 +26,4 @@
 
 <p>Thanks,<br><a href="https://zuheirdesai.com/">Zuheir Desai</a> and Varun Karekurve-Ramachandra</p>
 
-<figure><img src="{{ '/assets/images/conference-2024.jpg' | relative_url }}" alt="Political Economy of Development conference, 2024" width="1080" height="720" loading="lazy"></figure>
+<figure class="conference-photo"><a href="{{ '/assets/images/conference-2024.jpg' | relative_url }}" aria-label="View full-size 2024 conference photo"><img src="{{ '/assets/images/conference-2024.jpg' | relative_url }}" alt="Political Economy of Development conference, 2024" width="1080" height="720" loading="lazy"></a><figcaption><a href="{{ '/assets/images/conference-2024.jpg' | relative_url }}">View full-size photo</a></figcaption></figure>

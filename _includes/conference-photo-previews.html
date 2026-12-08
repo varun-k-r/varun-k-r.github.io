@@ -1,0 +1,8 @@
+<div class="conference-previews">
+  {% for photo in site.data.conference_photos %}
+  <figure class="conference-preview" id="{{ photo.year }}">
+    <a href="{{ photo.photo | relative_url }}" aria-label="View full-size {{ photo.year }} conference photo"><img src="{{ photo.thumbnail | relative_url }}" alt="{{ photo.year }} Political Economy of Development conference" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async"></a>
+    <figcaption><a href="{{ photo.photo | relative_url }}">View photo</a><a href="{{ '/pe-dev-conference/' | relative_url }}#{{ photo.year }}">{{ photo.year }} details</a></figcaption>
+  </figure>
+  {% endfor %}
+</div>
