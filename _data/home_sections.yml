@@ -12,7 +12,7 @@
   file: sections/cv.md
 - id: pe-dev-conference
   title: "PE Dev Conference"
-  file: sections/pe-dev-conference.md
+  file: sections/conference-overview.md
 - id: varun-what
   title: "Varun, What?"
   file: sections/varun-what.md

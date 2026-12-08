@@ -1,4 +1,3 @@
-/* Small adaptations for the existing content; typography and layout use Offprint. */
 :root { --paper: #fff; }
 @media (prefers-color-scheme: dark) { :root { --paper: #14120f; } }
 .masthead { display: grid; grid-template-columns: minmax(0, 1fr) 140px; gap: 1.2rem 1.5rem; align-items: start; }
@@ -13,6 +12,14 @@
 .site-section h3 { font-size: 1.02rem; font-weight: 600; margin: 1.7rem 0 .75rem; }
 .site-section h4 { font-size: 1rem; }
 .site-section [id] { scroll-margin-top: 1.25rem; }
+.research-list { margin: 0 0 1.5rem; padding-left: 1.45rem; }
+ul.research-list { list-style-type: disc; padding-left: 1.15rem; }
+.research-list > li { padding-left: .15rem; margin-bottom: 1.2rem; }
+.research-list > li::marker { color: var(--muted); }
+.research-list p { margin: 0; }
+.research-list .paper-notes { margin: .4rem 0 0; padding-left: 1.2rem; list-style-type: circle; }
+.paper-notes > li { margin-bottom: .25rem; color: var(--muted); font-size: .92rem; }
+.conference-years { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin: 1rem 0 1.25rem; font-family: var(--sans); font-size: .85rem; }
 .page-intro { font-weight: 600; }
 figure { margin: 1.5rem 0 2rem; }
 figure img { display: block; max-width: 100%; height: auto; }

@@ -1,0 +1,6 @@
+<nav class="conference-years" aria-label="Conference years">
+  {% assign conference_years = '2026,2025,2024' | split: ',' %}
+  {% for year in conference_years %}
+  <a {% if page.url == '/' %}id="{{ year }}" {% endif %}href="{% unless page.url == '/pe-dev-conference/' %}{{ '/pe-dev-conference/' | relative_url }}{% endunless %}#{{ year }}">{{ year }}</a>
+  {% endfor %}
+</nav>
